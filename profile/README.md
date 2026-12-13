@@ -18,5 +18,4 @@ DUMBBOT is an RSI system built on AETHER5-Mini. You train it, and it improves th
 
 ## GitHub activity
 
-![Vision Research GitHub stats](https://github-readme-stats.vercel.app/api?username=Vision-Studios-Entertainment&show_icons=true&hide_border=true&include_all_commits=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Vision-Studios-Entertainment&layout=compact&hide_border=true)
+GitHub stats widgets do not support organization accounts, so this section is omitted. Public work is listed above.
