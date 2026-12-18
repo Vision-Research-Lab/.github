@@ -12,7 +12,7 @@ Our work covers agent harnesses, recursive self-improvement (RSI), safety benchm
 
 AETHER5 is our main artificial intelligence system, and the agent harness and RSI work builds on it.
 
-[DUMBBOT](https://github.com/Vision-Studios-Entertainment/dumbbot) is an RSI system built on AETHER5-Mini. You train it, and it improves through recursive feedback instead of static prompts. Private for now. Official launch 23 December 2026.
+[DUMBBOT](https://github.com/Vision-Research-Lab/dumbbot) is an RSI system built on AETHER5-Mini. You train it, and it improves through recursive feedback instead of static prompts. Private for now. Official launch 23 December 2026.
 
 ## GitHub activity
 
